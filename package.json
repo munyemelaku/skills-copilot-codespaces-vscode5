@@ -1,0 +1,16 @@
+{
+  "name": "skills-copilot-codespaces-vscode5",
+  "version": "1.0.0",
+  "description": "My clone repository",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "keywords": ["skills", "copilot", "codespaces"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
